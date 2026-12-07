@@ -4,7 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.tooling.preview.Preview
-import dev.yuyuyuyuyu.mycomposables.MyMaterialTheme
+import dev.yuyuyuyuyu.mycomposables.LittleDivaTheme
 import dev.yuyuyuyuyu.whatisthedatetoday.di.createAppComponent
 import dev.yuyuyuyuyu.whatisthedatetoday.ui.main.MainScreen
 import org.jetbrains.compose.resources.stringResource
@@ -20,5 +20,5 @@ fun App(clock: Clock = Clock.System) {
     LaunchedEffect(language) {
         if (language.isNotEmpty()) setDocumentLanguage(language)
     }
-    MyMaterialTheme { MainScreen(appComponent) }
+    LittleDivaTheme { MainScreen(appComponent) }
 }
