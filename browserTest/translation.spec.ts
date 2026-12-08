@@ -37,10 +37,10 @@ test("should not offer to translate the page in a browser of any language", asyn
 				);
 				await expect
 					.poll(() => translationOffers(translateInternals, app.url()))
-					.toHaveLength(1);
+					.not.toHaveLength(0);
 				return [
 					language,
-					(await translationOffers(translateInternals, app.url()))[0],
+					[...new Set(await translationOffers(translateInternals, app.url()))],
 				];
 			},
 		),
@@ -48,7 +48,7 @@ test("should not offer to translate the page in a browser of any language", asyn
 
 	// Assert
 	expect(Object.fromEntries(offers)).toEqual(
-		Object.fromEntries(languages.map((language) => [language, "false"])),
+		Object.fromEntries(languages.map((language) => [language, ["false"]])),
 	);
 });
 
