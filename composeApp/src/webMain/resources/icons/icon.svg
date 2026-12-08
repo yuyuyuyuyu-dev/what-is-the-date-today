@@ -1,11 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <title>What is the date today</title>
-  <rect width="512" height="512" fill="#2C6BA8"/>
-  <rect x="116" y="136" width="280" height="264" rx="40" fill="#FFFFFF"/>
-  <path d="M116 176a40 40 0 0 1 40-40h200a40 40 0 0 1 40 40v34H116z" fill="#FFB0CF"/>
-  <rect x="172" y="100" width="28" height="68" rx="14" fill="#FFFFFF"/>
-  <rect x="312" y="100" width="28" height="68" rx="14" fill="#FFFFFF"/>
-  <g fill="#D3E6FF">
+  <rect width="512" height="512" fill="#120E1F"/>
+  <g fill="#E9C46A">
+    <circle cx="72" cy="88" r="5"/>
+    <circle cx="448" cy="72" r="6"/>
+    <circle cx="438" cy="452" r="4"/>
+    <circle cx="64" cy="430" r="5"/>
+  </g>
+  <rect x="116" y="136" width="280" height="264" rx="40" fill="#E9DDFF"/>
+  <path d="M116 176a40 40 0 0 1 40-40h200a40 40 0 0 1 40 40v34H116z" fill="#6A4FA6"/>
+  <rect x="172" y="100" width="28" height="68" rx="14" fill="#E9DDFF"/>
+  <rect x="312" y="100" width="28" height="68" rx="14" fill="#E9DDFF"/>
+  <g fill="#CDB8FF">
     <circle cx="178" cy="256" r="14"/>
     <circle cx="230" cy="256" r="14"/>
     <circle cx="282" cy="256" r="14"/>
@@ -18,5 +24,5 @@
     <circle cx="282" cy="360" r="14"/>
     <circle cx="334" cy="360" r="14"/>
   </g>
-  <path d="M282 278L289.64 297.48L310.53 298.73L294.36 312.02L299.63 332.27L282 321L264.37 332.27L269.64 312.02L253.47 298.73L274.36 297.48Z" fill="#F0C048" stroke="#F0C048" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M282 278L289.64 297.48L310.53 298.73L294.36 312.02L299.63 332.27L282 321L264.37 332.27L269.64 312.02L253.47 298.73L274.36 297.48Z" fill="#C79A2E" stroke="#C79A2E" stroke-width="8" stroke-linejoin="round"/>
 </svg>
