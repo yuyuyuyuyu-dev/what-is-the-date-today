@@ -1,7 +1,3 @@
 naming:
   FunctionNaming:
-    ignoreAnnotated: ["Composable", "Test"]
-
-style:
-  MagicNumber:
-    excludes: ["**/wasmJsTest/**"]
+    ignoreAnnotated: ["Composable"]
