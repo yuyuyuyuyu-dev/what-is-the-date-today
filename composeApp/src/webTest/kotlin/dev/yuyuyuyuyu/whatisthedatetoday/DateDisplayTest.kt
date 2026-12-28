@@ -12,7 +12,8 @@ import dev.yuyuyuyuyu.whatisthedatetoday.support.browserToday
 import dev.yuyuyuyuyu.whatisthedatetoday.support.restoreBrowserLanguage
 import dev.yuyuyuyuyu.whatisthedatetoday.support.setBrowserLanguage
 import kotlinx.datetime.LocalDateTime
-import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
+import kotlinx.datetime.TransitionHandler
 import kotlinx.datetime.toInstant
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 import org.jetbrains.compose.resources.awaitPendingResourceStateLoads
@@ -102,6 +103,10 @@ class DateDisplayTest {
 
     private fun clockAt(localDateTime: LocalDateTime) =
         object : Clock {
-            override fun now() = localDateTime.toInstant(TimeZone.currentSystemDefault())
+            override fun now() =
+                localDateTime.toInstant(
+                    timeZone = TimeZoneContext.System.currentTimeZone(),
+                    onTransition = TransitionHandler.USE_OFFSET_BEFORE,
+                )
         }
 }
