@@ -5,7 +5,8 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.v2.runComposeUiTest
 import kotlinx.datetime.LocalDateTime
-import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
+import kotlinx.datetime.TransitionHandler
 import kotlinx.datetime.toInstant
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 import org.jetbrains.compose.resources.awaitPendingResourceStateLoads
@@ -20,7 +21,11 @@ class SpecificationTest {
             // Arrange
             val clock =
                 object : Clock {
-                    override fun now() = LocalDateTime(2023, 6, 22, 0, 0).toInstant(TimeZone.currentSystemDefault())
+                    override fun now() =
+                        LocalDateTime(2023, 6, 22, 0, 0).toInstant(
+                            timeZone = TimeZoneContext.System.currentTimeZone(),
+                            onTransition = TransitionHandler.USE_OFFSET_BEFORE,
+                        )
                 }
 
             // Act
